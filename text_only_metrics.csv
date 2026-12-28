@@ -1,0 +1,11 @@
+Language,Attack,Samples,Accuracy (%),Precision (%),Recall (%),F1 Score (%),WER (%),CER (%)
+English,character_level,500,78.53,78.56,78.53,78.55,21.47,4.06
+English,word_level,500,90.5,93.33,93.37,93.35,9.81,9.46
+Hindi,character_level,500,82.32,82.33,82.32,82.32,17.68,3.85
+Hindi,word_level,500,90.23,93.13,93.16,93.15,10.09,9.75
+Telugu,character_level,500,71.85,71.85,71.85,71.85,28.15,4.37
+Telugu,word_level,500,90.91,93.82,93.64,93.73,9.37,9.37
+Kannada,character_level,500,69.24,69.26,69.24,69.25,30.76,4.4
+Kannada,word_level,500,90.7,93.63,93.41,93.52,9.57,9.57
+Tamil,character_level,500,67.62,67.62,67.62,67.62,32.38,4.37
+Tamil,word_level,500,90.36,93.04,93.45,93.24,9.97,9.85
